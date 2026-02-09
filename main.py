@@ -6,3 +6,4 @@ def f(x):
 int,error = integrate.quad(f, 0, 2)
 
 print(int)
+#print(error)
